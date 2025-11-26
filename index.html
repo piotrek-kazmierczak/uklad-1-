@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>uklad</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+  .header, .footer {
+    border: 2px solid black;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+  }
+  .container {
+    display: flex;
+    height: 80vh;
+  }
+  .left, .center, .right {
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+  }
+  .left, .right {
+    width: 20%;
+  }
+  .center {
+    width: 60%;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">blok nagłówkowy</div>
+
+<div class="container">
+  <div class="left">blok sekcji lewej</div>
+  <div class="center">blok sekcji środkowej</div>
+  <div class="right">blok sekcji prawej</div>
+</div>
+
+<div class="footer">blok stopki</div>
+
+</body>
+</html>
